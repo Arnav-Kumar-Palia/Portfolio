@@ -1,0 +1,85 @@
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.about-copy p {
+  margin: 0 0 20px;
+  font-size: 1.06rem;
+  line-height: 1.8;
+}
+
+.about-copy p:first-child {
+  font-size: 1.2rem;
+  color: var(--text-h);
+}
+
+.about-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  margin: 36px 0 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--border);
+  overflow: hidden;
+}
+
+.about-fact {
+  padding: 18px 20px;
+  background: var(--bg-elev);
+}
+
+.about-fact dt {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.about-fact dd {
+  margin: 6px 0 0;
+  color: var(--text-h);
+  font-weight: 500;
+}
+
+.about-focus {
+  display: grid;
+  gap: 16px;
+}
+
+.focus-card {
+  display: flex;
+  gap: 18px;
+  padding: 24px;
+}
+
+.focus-card h3 {
+  margin: 2px 0 6px;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.focus-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 960px) {
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 520px) {
+  .about-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
