@@ -28,7 +28,7 @@ export const profile = {
 export const about = {
   paragraphs: [
     "I'm a software engineer who enjoys working across the whole stack, from the player that streams video onto a living-room TV to the services and APIs behind it.",
-    "At Xperi, I build and maintain a React-based smart-TV and web app that delivers Live TV, VOD and nDVR recordings, with Shaka Player handling adaptive HLS/DASH playback and DRM. On the backend, I've helped migrate a legacy Apache Struts system to Spring Boot REST APIs and break a monolith into microservices.",
+    "At Xperi, I build and maintain a React-based smart-TV (Tizen and webOS) and web app that delivers Live TV, VOD and nDVR recordings, with Shaka Player handling adaptive HLS/DASH playback and DRM. On the backend, I built a Spring Boot coupon management microservice on AWS DynamoDB, containerized with Docker and deployed on Kubernetes.",
     'Before that, at Thrifty AI, I built a Flask, React and PostgreSQL platform for creating AI-powered digital humans, with OpenAI function calling, knowledge-base retrieval and real-time Socket.IO messaging.',
   ],
   focus: [
@@ -40,7 +40,7 @@ export const about = {
     {
       icon: 'server',
       title: 'Backend & APIs',
-      text: 'Spring Boot REST APIs and microservices, plus Flask and Express backends on PostgreSQL and MongoDB.',
+      text: 'Spring Boot microservices on AWS DynamoDB, shipped with Docker and Kubernetes, plus Flask and Express backends on PostgreSQL and MongoDB.',
     },
     {
       icon: 'spark',
@@ -58,13 +58,13 @@ export const experience = [
     current: true,
     summary: 'Modernizing a streaming platform for smart TVs and the web.',
     points: [
-      'Migrated a legacy Apache Struts backend to Spring Boot RESTful APIs and helped refactor a monolithic application into microservices, improving modularity, scalability and build efficiency.',
-      'Built and maintain a React-based smart-TV/web application delivering Live TV, VOD, nDVR (recordings), one-pass recordings, parental controls and bookmarking.',
+      'Developed a Spring Boot Coupon Management microservice on AWS DynamoDB, handling unique coupon allocation and expiry validation, then containerized it with Docker and deployed it on Kubernetes.',
+      'Built and maintain a React-based smart-TV/web application (Tizen and webOS) delivering Live TV, VOD, nDVR (recordings), one-pass recordings, parental controls and bookmarking.',
       'Integrated and customized Shaka Player as the core playback engine, configuring adaptive bitrate (ABR) behavior, buffering logic and UI controls for secure HLS/DASH delivery.',
       'Implemented DRM license fetching, retry mechanisms and structured error handling for playback resilience and content-security compliance across Live, VOD and nDVR streams.',
       'Debugged and resolved critical production playback issues under time pressure, improving streaming reliability, startup performance and viewer experience across TV devices.',
     ],
-    tags: ['React', 'Spring Boot', 'Microservices', 'Shaka Player', 'HLS / DASH', 'DRM'],
+    tags: ['React', 'Shaka Player', 'HLS / DASH', 'DRM', 'Spring Boot', 'DynamoDB', 'Docker', 'Kubernetes'],
   },
   {
     company: 'Thrifty AI',
@@ -138,13 +138,13 @@ export const skills = [
   },
   {
     icon: 'signal',
-    title: 'Streaming & Playback',
-    items: ['Shaka Player', 'HLS', 'DASH', 'DRM', 'Adaptive bitrate (ABR)'],
+    title: 'Streaming & Smart TV',
+    items: ['Shaka Player', 'HLS', 'DASH', 'DRM', 'Adaptive bitrate (ABR)', 'Tizen', 'webOS'],
   },
   {
     icon: 'database',
     title: 'Data & Architecture',
-    items: ['PostgreSQL', 'MongoDB', 'REST APIs', 'Microservices', 'WebSockets'],
+    items: ['PostgreSQL', 'MongoDB', 'DynamoDB', 'REST APIs', 'Microservices', 'WebSockets'],
   },
   {
     icon: 'package',
@@ -154,7 +154,19 @@ export const skills = [
   {
     icon: 'wrench',
     title: 'Developer Tools',
-    items: ['Git', 'GitHub', 'Jenkins', 'AWS', 'Firebase', 'JavaFX', 'VirtualBox', 'VS Code', 'IntelliJ'],
+    items: [
+      'Git',
+      'GitHub',
+      'Docker',
+      'Kubernetes',
+      'Jenkins',
+      'AWS',
+      'Firebase',
+      'JavaFX',
+      'VirtualBox',
+      'VS Code',
+      'IntelliJ',
+    ],
   },
 ]
 
@@ -183,6 +195,9 @@ export const marquee = [
   'HLS / DASH',
   'DRM',
   'Microservices',
+  'Docker',
+  'Kubernetes',
+  'DynamoDB',
   'TypeScript',
   'Java',
   'Flask',
